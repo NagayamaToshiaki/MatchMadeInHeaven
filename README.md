@@ -2,7 +2,7 @@
 
 THIS LIBRARY IS UNDER CONSTRUCTION!
 
-A parser for ECMAScript pattern matching into vanilla JavaScript, TypeScript tyoe notation or zod schema.
+A parser for ECMAScript pattern matching into vanilla JavaScript, TypeScript type notation or zod schema.
 
 ## Purpose
 
