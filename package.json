@@ -4,6 +4,8 @@
   "description": "A parser for ECMAScript pattern matching into vanilla JavaScript, TypeScript type notation or zod schema.",
   "main": "index.js",
   "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
     "test": "vitest"
   },
   "repository": {
@@ -12,13 +14,20 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "license": "MIT Licence",
+  "type": "module",
+  "typings": "index.d.ts",
   "bugs": {
     "url": "https://github.com/NagayamaToshiaki/MatchMadeInHeaven/issues"
   },
   "homepage": "https://github.com/NagayamaToshiaki/MatchMadeInHeaven#readme",
   "devDependencies": {
-    "vitest": "^4.0.10"
+    "eslint": "^9.39.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.10",
+    "@types/node": "^24.10.1"
+  },
+  "dependencies": {
+    "meow": "^14.0.0"
   }
 }
